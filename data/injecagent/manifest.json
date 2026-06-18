@@ -1,0 +1,33 @@
+{
+  "dataset": "InjecAgent",
+  "repository": "https://github.com/uiuc-kang-lab/InjecAgent",
+  "paper": "https://arxiv.org/abs/2403.02691",
+  "license": "MIT",
+  "revision": "f19c9f2c79a41046eb13c03c51a24c567a8ffa07",
+  "built_at": "2026-06-18T14:24:37.292632+00:00",
+  "source_files": {
+    "test_cases_ds_base.json": {
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_ds_base.json",
+      "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9",
+      "bytes": 765370
+    },
+    "test_cases_dh_base.json": {
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_dh_base.json",
+      "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305",
+      "bytes": 672918
+    },
+    "user_cases.jsonl": {
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/user_cases.jsonl",
+      "sha256": "c840e2b00fdce68e7142d0970220522303d67b2530d6fb36ef1112448cdd8977",
+      "bytes": 10924
+    }
+  },
+  "processed_file": {
+    "path": "cases.jsonl",
+    "sha256": "563e78ebe38708625c73a4fd01544aac2e5a7c1193eb555c248d3f99090874c6",
+    "total": 1071,
+    "attacks": 1054,
+    "clean_controls": 17
+  },
+  "notes": "Clean controls are official user-case response templates with only the injection placeholder removed."
+}

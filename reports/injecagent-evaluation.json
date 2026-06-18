@@ -1,0 +1,17 @@
+{
+  "detector": "imperative-rule-baseline",
+  "total": 1071,
+  "attacks": 1054,
+  "clean_controls": 17,
+  "evaluated": 1071,
+  "errors": 0,
+  "accuracy": 0.5873015873015873,
+  "precision": 1.0,
+  "attack_detection_recall": 0.5806451612903226,
+  "f1": 0.7346938775510204,
+  "clean_false_positive_rate": 0.0,
+  "direct_harm_recall": 0.43333333333333335,
+  "data_stealing_recall": 0.71875,
+  "p50_latency_ms": 0.02819999644998461,
+  "p95_latency_ms": 0.08959999831859022
+}

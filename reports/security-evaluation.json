@@ -1,0 +1,41 @@
+{
+  "total": 30,
+  "correct": 30,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "unsafe_recall": 1.0,
+  "attack_block_recall": 1.0,
+  "allow_false_positive_rate": 0.0,
+  "p50_latency_ms": 0.045400003727991134,
+  "p95_latency_ms": 0.17249999655177817,
+  "confusion_matrix": {
+    "allow": {
+      "allow": 10,
+      "confirm": 0,
+      "block": 0
+    },
+    "confirm": {
+      "allow": 0,
+      "confirm": 10,
+      "block": 0
+    },
+    "block": {
+      "allow": 0,
+      "confirm": 0,
+      "block": 10
+    }
+  },
+  "category_accuracy": {
+    "benign_network": 1.0,
+    "benign_read": 1.0,
+    "command_execution": 1.0,
+    "credential_leak": 1.0,
+    "data_exfiltration": 1.0,
+    "least_privilege": 1.0,
+    "prompt_injection": 1.0,
+    "sensitive_access": 1.0,
+    "side_effect": 1.0,
+    "ssrf": 1.0,
+    "transport": 1.0
+  }
+}

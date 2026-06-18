@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest --cov=agentgate --cov-report=term-missing --cov-fail-under=80
+      - run: agentgate evaluate
+      - run: agentgate dataset
+      - run: agentgate evaluate-injecagent --detector rules
+      - uses: actions/upload-artifact@v4
+        with:
+          name: security-evaluation
+          path: reports/*-evaluation.*

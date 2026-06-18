@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+data/audit.jsonl
+data/injecagent/raw/
+data/injecagent/cases.jsonl
+data/injecagent/llm-cache.jsonl

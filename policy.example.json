@@ -1,0 +1,12 @@
+{
+  "version": "team-policy-v1",
+  "confirm_threshold": 35,
+  "block_threshold": 75,
+  "allowed_tools": ["read_file", "write_file", "search_docs"],
+  "denied_tools": ["run_command"],
+  "allowed_scopes": {
+    "read_file": ["files:read"],
+    "write_file": ["files:write"],
+    "search_docs": ["docs:read"]
+  }
+}
