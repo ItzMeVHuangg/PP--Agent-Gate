@@ -522,6 +522,3 @@ The project design also follows the official [MCP Security Best Practices](https
 
 ---
 
-## CV-Ready Summary
-
-> Built AgentGate, a policy-enforced MCP security gateway with explainable `allow/confirm/block` controls, least-privilege scopes, SSRF and credential-exfiltration defenses, and tamper-evident audit logs; created a reproducible InjecAgent pipeline with a pinned revision and SHA-256 verification for 1,054 public attacks, measured a deterministic baseline across direct-harm and data-stealing scenarios, and implemented cached evaluation adapters for free-tier and local LLMs using FastAPI, Pydantic, Docker, pytest, and GitHub Actions.
